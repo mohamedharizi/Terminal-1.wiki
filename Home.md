@@ -12,6 +12,6 @@
 ## 3)Editing commands
 
 
-4)Print and conversion commands
+## 4)Print and conversion commands
 
-5)Other commands
+## 5)Other commands
